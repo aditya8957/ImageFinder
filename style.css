@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #e7ffdb;
+    width: 100vw;
+    max-height: 100vh;
+    overflow-x: hidden;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    height: 100%;
+    width: 100%;
+}
+.allImg{
+    margin-top: 30px;
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+
+}
+.singleImg{
+    border: 1px solid #414141;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #edecec;
+ 
+}
